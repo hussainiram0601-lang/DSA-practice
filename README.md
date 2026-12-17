@@ -104,6 +104,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0035-search-insert-position/) | Easy |
 | [0046-permutations](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0047-permutations-ii/) | Medium |
 | [0048-rotate-image](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0053-maximum-subarray/) | Medium |
@@ -230,6 +231,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0015-3sum/) | Medium |
+| [0047-permutations-ii](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0047-permutations-ii/) | Medium |
 | [0049-group-anagrams](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0056-merge-intervals](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0056-merge-intervals/) | Medium |
 | [0075-sort-colors](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0075-sort-colors/) | Medium |
@@ -715,6 +717,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0046-permutations](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0046-permutations/) | Medium |
+| [0047-permutations-ii](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0047-permutations-ii/) | Medium |
 | [0078-subsets](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0078-subsets/) | Medium |
 | [0131-palindrome-partitioning](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0131-palindrome-partitioning/) | Medium |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/3348-smallest-divisible-digit-product-ii/) | Hard |

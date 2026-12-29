@@ -390,6 +390,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0392-is-subsequence](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0392-is-subsequence/) | Easy |
 | [0474-ones-and-zeroes](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0474-ones-and-zeroes/) | Medium |
 | [0516-longest-palindromic-subsequence](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0516-longest-palindromic-subsequence/) | Medium |
+| [0535-encode-and-decode-tinyurl](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 | [0844-backspace-string-compare](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [0926-flip-string-to-monotone-increasing](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0926-flip-string-to-monotone-increasing/) | Medium |
 | [1071-greatest-common-divisor-of-strings](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1071-greatest-common-divisor-of-strings/) | Easy |
@@ -501,6 +502,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0349-intersection-of-two-arrays](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0496-next-greater-element-i](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0496-next-greater-element-i/) | Easy |
+| [0535-encode-and-decode-tinyurl](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 | [0652-find-duplicate-subtrees](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0997-find-the-town-judge](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0997-find-the-town-judge/) | Easy |
@@ -650,6 +652,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0232-implement-queue-using-stacks](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0295-find-median-from-data-stream](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0295-find-median-from-data-stream/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0535-encode-and-decode-tinyurl](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 | [0707-design-linked-list](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0707-design-linked-list/) | Medium |
 | [0901-online-stock-span](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0901-online-stock-span/) | Medium |
 | [1472-design-browser-history](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1472-design-browser-history/) | Medium |
@@ -907,4 +910,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0022-generate-parentheses/) | Medium |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 <!---LeetCode Topics End-->

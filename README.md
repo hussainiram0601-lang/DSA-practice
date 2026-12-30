@@ -379,6 +379,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0022-generate-parentheses](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0058-length-of-last-word](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0058-length-of-last-word/) | Easy |
+| [0071-simplify-path](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0071-simplify-path/) | Medium |
 | [0076-minimum-window-substring](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0076-minimum-window-substring/) | Hard |
 | [0097-interleaving-string](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0097-interleaving-string/) | Medium |
 | [0125-valid-palindrome](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0125-valid-palindrome/) | Easy |
@@ -611,6 +612,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0042-trapping-rain-water/) | Hard |
+| [0071-simplify-path](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0071-simplify-path/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0144-binary-tree-preorder-traversal/) | Easy |

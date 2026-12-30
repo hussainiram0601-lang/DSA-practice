@@ -5,21 +5,21 @@
 #         self.next = next
 class Solution:
     def rotateRight(self, head: Optional[ListNode], k: int) -> Optional[ListNode]:
-        if head==None or head.next==None:
+        if not head or not head.next:
             return head
-        last = head
-        l = 0
-        while last.next!=None:
-            last = last.next
+        tail = head
+        l=1
+        while tail.next:
+            tail = tail.next
             l+=1
-        l+=1
         k = k%l
-        if k==0:
+        if k == 0:
             return head
+        swap = l-k-1
         curr = head
-        for i in range(l-k-1):
+        for i in range(swap):
             curr = curr.next
-        last.next = head
-        head = curr.next
+        new_head =  curr.next
         curr.next = None
-        return head
+        tail.next = head
+        return new_head

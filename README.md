@@ -188,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1514-path-with-maximum-probability](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1514-path-with-maximum-probability/) | Medium |
 | [1626-best-team-with-no-conflicts](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1626-best-team-with-no-conflicts/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1672-richest-customer-wealth/) | Easy |
+| [1834-single-threaded-cpu](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1834-single-threaded-cpu/) | Medium |
 | [1929-concatenation-of-array](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1929-concatenation-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
@@ -265,6 +266,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0912-sort-an-array](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0912-sort-an-array/) | Medium |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1498-number-of-subsequences-that-satisfy-the-given-sum-condition/) | Medium |
 | [1626-best-team-with-no-conflicts](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1626-best-team-with-no-conflicts/) | Medium |
+| [1834-single-threaded-cpu](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1834-single-threaded-cpu/) | Medium |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2300-successful-pairs-of-spells-and-potions](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/2300-successful-pairs-of-spells-and-potions/) | Medium |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
@@ -553,6 +555,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0912-sort-an-array](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/0912-sort-an-array/) | Medium |
 | [1046-last-stone-weight](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1046-last-stone-weight/) | Easy |
 | [1514-path-with-maximum-probability](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1514-path-with-maximum-probability/) | Medium |
+| [1834-single-threaded-cpu](https://github.com/hussainiram0601-lang/DSA-practice/tree/main/1834-single-threaded-cpu/) | Medium |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
